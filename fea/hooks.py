@@ -242,3 +242,5 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+# Example: Export all Custom Fields and Property Setters
+fixtures = ["Builder Page"]

@@ -1,0 +1,212 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:passport_number",
+ "creation": "2025-07-08 01:35:48.450900",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "full_name",
+  "gender",
+  "passport_number",
+  "your_photo",
+  "passport_image",
+  "local_id",
+  "phone_number",
+  "date_of_birth",
+  "medical_complete",
+  "medical_number",
+  "education_level",
+  "languages",
+  "training_and_certification",
+  "profession",
+  "other_profession",
+  "experience",
+  "country_worked",
+  "status",
+  "country_sent",
+  "salary",
+  "date_of_employment",
+  "notes",
+  "files",
+  "file_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "Male\nFemale",
+   "reqd": 1
+  },
+  {
+   "fieldname": "passport_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Passport Number",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "your_photo",
+   "fieldtype": "Attach Image",
+   "label": "Your Photo",
+   "reqd": 1
+  },
+  {
+   "fieldname": "passport_image",
+   "fieldtype": "Attach Image",
+   "label": "Passport Image",
+   "reqd": 1
+  },
+  {
+   "fieldname": "local_id",
+   "fieldtype": "Data",
+   "label": "Local ID",
+   "reqd": 1
+  },
+  {
+   "fieldname": "phone_number",
+   "fieldtype": "Data",
+   "label": "Phone Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth"
+  },
+  {
+   "default": "0",
+   "fieldname": "medical_complete",
+   "fieldtype": "Check",
+   "label": "Medical Complete"
+  },
+  {
+   "fieldname": "medical_number",
+   "fieldtype": "Data",
+   "label": "Medical Number"
+  },
+  {
+   "default": "None",
+   "fieldname": "education_level",
+   "fieldtype": "Select",
+   "label": "Education Level",
+   "options": "None\nElementary\nCertificate\nHigh School\nDiploma\nTevet\nBachelor's\nMaster's\nPhD",
+   "reqd": 1
+  },
+  {
+   "fieldname": "languages",
+   "fieldtype": "Data",
+   "label": "Languages",
+   "reqd": 1
+  },
+  {
+   "fieldname": "training_and_certification",
+   "fieldtype": "Small Text",
+   "label": "Training, Skills and Certification "
+  },
+  {
+   "fieldname": "profession",
+   "fieldtype": "Link",
+   "label": "Profession",
+   "options": "Profession",
+   "reqd": 1
+  },
+  {
+   "fieldname": "other_profession",
+   "fieldtype": "Data",
+   "label": "Other Profession"
+  },
+  {
+   "fieldname": "experience",
+   "fieldtype": "Select",
+   "label": "Experience",
+   "options": "None\n1 Year\n1+ Year\n2+ Years\n3+ Years\n4+ Years\n5+ Years\n6+ Years\n7+ Years\n8+ Years\n9+ Years\n10+ Years\n11+ Years\n12+ Years\n14+ Years\n15+ Years\n18+ Years\n20+ Years",
+   "reqd": 1
+  },
+  {
+   "default": "Ethiopia",
+   "fieldname": "country_worked",
+   "fieldtype": "Autocomplete",
+   "label": "Country Worked",
+   "options": "UAE\nSaudi Arabia\nQatar\nOman\nKenya\nSudan\nKuwait\nBahrain\nLebanon\nSouth Africa\nFrance\nIndia\nRussia\nMexico\nVietnam\nGhana\nPoland\nPakistan\nSpain\nNigeria\nChina\nMalaysia\nRomania\nTanzania\nCzech Republic\nSomalia\nItaly\nMali\nPeru\nGermany\nColombia\nSenegal\nJapan\nUSA\nCanada\nSingapore\nKazakhstan\nEgypt\nBrazil\nAustria\nArgentina\nTurkey\nBelgium\nMorocco\nPortugal\nAlgeria\nIsrael\nGuinea\nChile\nCosta Rica\nJordan\nSwitzerland\nUK",
+   "reqd": 1
+  },
+  {
+   "default": "Available",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Available\nProcess in Progress\nProcessed\nCompleted\nUnavailable\nMissing Details"
+  },
+  {
+   "default": "None",
+   "fieldname": "country_sent",
+   "fieldtype": "Select",
+   "label": "Country sent",
+   "options": "UAE\nSaudi\nLebanon\nKuwait\nJordan\nYemen\nOman\nSyria\nNone"
+  },
+  {
+   "fieldname": "salary",
+   "fieldtype": "Currency",
+   "label": "Salary"
+  },
+  {
+   "fieldname": "date_of_employment",
+   "fieldtype": "Date",
+   "label": "Date of employment"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "files",
+   "fieldtype": "Attach",
+   "label": "Files"
+  },
+  {
+   "fieldname": "file_id",
+   "fieldtype": "Data",
+   "label": "File ID"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-14 01:21:01.107010",
+ "modified_by": "Administrator",
+ "module": "FEA",
+ "name": "CV",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
