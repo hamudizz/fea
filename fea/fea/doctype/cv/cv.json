@@ -58,6 +58,7 @@
    "fieldname": "your_photo",
    "fieldtype": "Attach Image",
    "label": "Your Photo",
+   "make_attachment_public": 1,
    "reqd": 1
   },
   {
@@ -99,14 +100,14 @@
    "fieldname": "education_level",
    "fieldtype": "Select",
    "label": "Education Level",
-   "options": "None\nElementary\nCertificate\nHigh School\nDiploma\nTevet\nBachelor's\nMaster's\nPhD",
+   "options": "None\nElementary\nCertificate\nHigh School\nDiploma\nTevet\nBachelor's\nMaster's\nPhD\nUniversity\nHigh school",
    "reqd": 1
   },
   {
    "fieldname": "languages",
-   "fieldtype": "Data",
+   "fieldtype": "Link",
    "label": "Languages",
-   "reqd": 1
+   "options": "Languages"
   },
   {
    "fieldname": "training_and_certification",
@@ -183,7 +184,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-10-14 01:21:01.107010",
+ "modified": "2025-10-19 18:16:07.259121",
  "modified_by": "Administrator",
  "module": "FEA",
  "name": "CV",

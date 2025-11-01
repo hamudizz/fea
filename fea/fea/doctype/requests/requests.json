@@ -1,12 +1,14 @@
 {
  "actions": [],
+ "allow_import": 1,
  "allow_rename": 1,
  "autoname": "format:{recruit_cv}-{DD,MM,YY}-{#####}",
  "creation": "2025-07-08 02:01:34.628962",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "recruit_cv"
+  "recruit_cv",
+  "employer"
  ],
  "fields": [
   {
@@ -14,12 +16,18 @@
    "fieldtype": "Link",
    "label": "Recruit CV",
    "options": "CV"
+  },
+  {
+   "fieldname": "employer",
+   "fieldtype": "Link",
+   "label": "Employer",
+   "options": "User"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-10-14 01:23:25.287857",
+ "modified": "2025-10-19 19:35:41.679628",
  "modified_by": "Administrator",
  "module": "FEA",
  "name": "Requests",
